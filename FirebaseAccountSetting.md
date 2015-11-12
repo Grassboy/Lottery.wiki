@@ -48,3 +48,9 @@ Lottery 抽獎程式
 如此一來 Firebase 就設定完畢了！
 整個抽獎系統到時就會拿這組 email 和密碼作為系統的權限控管喲~
 
+## 總結：
+經過了一連串的設定，您將得到三個重要資訊
+ * email: 登入 Firebase 的 email 帳號
+ * 密碼: 對應到該帳號的密碼
+ * Firebase 主機資訊: 到時抽獎系統要連上的 firebase server 位置，可在 Firebase 頁面點選 Data，瀏覽器顯示的網址即為主機資訊(以下圖而言，https://new)
+![Firebase Server Information](http://i.imgur.com/YdcMOtF.png)
