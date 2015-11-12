@@ -1,0 +1,50 @@
+Lottery 抽獎程式
+================
+
+## Firebase 設定方式
+
+連線至 http://firebase.com
+
+註冊一個 Firebase 帳號(免費帳號即可)   
+註冊完畢後，會出現下圖介面，點選 Manage App   
+![Firebase 設定](http://i.imgur.com/QG3X8z9.png)
+
+點選 Security & Rules 進行權限設定   
+![Firebase 權限設定](http://i.imgur.com/qFzddTu.png)
+
+
+將原本預設的規則全選刪除   
+![Firebase Rule Setting](http://i.imgur.com/Dxr2jTE.png)
+
+改貼下面這段  
+``` javascript
+{
+  "rules": {
+    "auth": {
+      "$uid": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      }
+    }
+  }
+}
+```
+
+貼完後按 SAVE RULES，如下圖：   
+![Firebase Rule Save](http://i.imgur.com/9udLBYK.png)
+
+點選介面左方的 Login & Auth，如下圖：   
+![Firebase Rule Save](http://i.imgur.com/2KFR1PO.png)
+
+進去後，先勾選 `Enable Email & Password Authentication`
+![Firebase Auth Setting](http://i.imgur.com/V6xwo4Z.png)
+
+勾選之後，多出一大堆表格，別嚇到，直接捲到下面的  Registered Users，並選擇 Add User，如下圖：
+![Firebase Add User](http://i.imgur.com/RlVkphV.png)
+
+點下去後，輸入 Email 和密碼，並且按 Add User 送出，如下圖：
+![Firebase Add User Form](http://i.imgur.com/S7HPWBS.png)
+
+如此一來 Firebase 就設定完畢了！
+整個抽獎系統到時就會拿這組 email 和密碼作為系統的權限控管喲~
+
