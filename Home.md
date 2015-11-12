@@ -2,7 +2,7 @@
 
 DataFormat
 
-FirebaseAccountSetting
+[FirebaseAccountSetting](https://github.com/Grassboy/Lottery/wiki/FirebaseAccountSetting)
 
 JustFontAccountSetting
 
