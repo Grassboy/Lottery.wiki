@@ -37,7 +37,7 @@ Lottery 抽獎程式
 ![Firebase Rule Save](http://i.imgur.com/2KFR1PO.png)
 
 進去後，先勾選 `Enable Email & Password Authentication`
-![Firebase Auth Setting](http://i.imgur.com/V6xwo4Z.png)
+![Firebase Auth Setting](http://i.imgur.com/hs33wKe.png)
 
 勾選之後，多出一大堆表格，別嚇到，直接捲到下面的  Registered Users，並選擇 Add User，如下圖：
 ![Firebase Add User](http://i.imgur.com/RlVkphV.png)
