@@ -53,4 +53,4 @@ Lottery 抽獎程式
  * email: 登入 Firebase 的 email 帳號
  * 密碼: 對應到該帳號的密碼
  * Firebase 主機資訊: 到時抽獎系統要連上的 firebase server 位置，可在 Firebase 頁面點選 Data，瀏覽器顯示的網址即為主機資訊(以下圖而言，`https://new-server-1234.firebaseio.com` 即為我們要的 server 位置)
-![Firebase Server Information](http://i.imgur.com/YdcMOtF.png)
+![Firebase Server Information](http://i.imgur.com/BRuZUQB.png)
