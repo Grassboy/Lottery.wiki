@@ -3,8 +3,8 @@ Lottery 抽獎程式
 
 ## Firebase 設定方式
 
-連線至 https://firebase.google.com/ 
-登入 google 帳號 (沒有 google 帳號 or 不想用自己 google 帳號的，請自行申請新的帳號)    
+連線至 https://firebase.google.com/    
+登入 google 帳號 (沒有 google 帳號 or 不想用自己 google 帳號的，請自行申請新的帳號)      
 ![登入 Google 帳號](http://i.imgur.com/kOX5euv.png)
 
 按下 "Get Start For Free"    
