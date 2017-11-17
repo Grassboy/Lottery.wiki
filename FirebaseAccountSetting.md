@@ -7,11 +7,11 @@ Lottery 抽獎程式
 登入 google 帳號 (沒有 google 帳號 or 不想用自己 google 帳號的，請自行申請新的帳號)      
 ![登入 Google 帳號](http://i.imgur.com/kOX5euv.png)
 
-按下 "Get Start For Free"    
-![Get Start For Free](http://i.imgur.com/XGKTAv1.png)
+按下 "Get Start"    
+![Get Start](https://i.imgur.com/ft289C7.png)
 
-選擇 "建立新專案"    
-![建立新專案](http://i.imgur.com/mbNLTW8.png)
+選擇 "新增專案"    
+![新增專案](https://i.imgur.com/mpumOPv.png)
 
 輸入專案資訊    
 ![輸入專案資訊](http://i.imgur.com/eXiWAJb.png)
@@ -19,8 +19,8 @@ Lottery 抽獎程式
 一個 Firebase 專案就降子建立完畢了…點進該專案    
 ![專案建好了](http://i.imgur.com/ZIwY0mG.png)
 
-點選 Authentication    
-![Authentication](http://i.imgur.com/rM1gWYP.png)
+點選 DEVELOP -> Authentication    
+![Authentication](https://i.imgur.com/DLng2wD.png)
 
 選擇 "設定登入方式"    
 ![設定登入方式](http://i.imgur.com/ollfZf6.png)
@@ -41,14 +41,14 @@ OAuth 重新導向網域設定…
 
 ## 設定抽獎程式
 
-請先在 Firebase 後台開啟 "Overview" 那頁    
-![overview](http://i.imgur.com/3TvcVA0.png)
+請先在 Firebase 後台開啟 "Project Overview" 那頁    
+![project overview](https://i.imgur.com/o1hzyt6.png)
 
 點選"將 Firebase 加入您的網路應用程式"    
-![Firebase Web](http://i.imgur.com/vLENWSL.png)
+![Firebase Web](https://i.imgur.com/Tfr0AqN.png)
 
 會跳出一個對話方塊，中間有要貼到抽獎程式的設定：    
-![Firebase 設定](http://i.imgur.com/jEkoqFL.png)
+![Firebase 設定](https://i.imgur.com/vevagxm.png)
 
 打開抽獎程式→進行系統設定    
 ![系統設定](http://i.imgur.com/7osIQo5.png)
