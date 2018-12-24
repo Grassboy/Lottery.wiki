@@ -14,28 +14,53 @@ Lottery 抽獎程式
 ![新增專案](https://i.imgur.com/mpumOPv.png)
 
 輸入專案資訊    
-![輸入專案資訊](http://i.imgur.com/eXiWAJb.png)
+![輸入專案資訊](https://i.imgur.com/qBV5kvI.png)
 
 一個 Firebase 專案就降子建立完畢了…點進該專案    
 ![專案建好了](http://i.imgur.com/ZIwY0mG.png)
 
-點選 DEVELOP -> Authentication    
-![Authentication](https://i.imgur.com/DLng2wD.png)
+點選 開發(DEVELOP) -> Authentication    
+![Authentication](https://i.imgur.com/LUOgCgX.png)
 
 選擇 "設定登入方式"    
-![設定登入方式](http://i.imgur.com/ollfZf6.png)
-
 在"電子郵件/密碼"項目按下編輯圖示(一支筆)   
 然後啟用→儲存，如下圖：    
-![啟用 email 認證](http://i.imgur.com/bpgsvIx.png)
+![啟用 email 認證](https://i.imgur.com/Qrj6BT0.png)
 
-OAuth 重新導向網域設定…   
+往下捲到 OAuth 重新導向網域設定…   
 按下新增網域→加入 grassboy.github.io → 新增，如下圖：    
-![OAuth 設定](http://i.imgur.com/rNwLhQb.png)
+![OAuth 設定](https://i.imgur.com/8uX7He8.png)
 
 點選"使用者"分頁   
 新增使用者→指定要登入 firebase 的 email 和 密碼 → 按下"新增使用者"    
 ![新增使用者](http://i.imgur.com/Zig9wyW.png)
+
+設定備援系統資料庫
+點選 開發(DEVELOP) -> Database
+一開始看到的 Cloud Firestore，別理它，直接往下捲
+![ignore Firestore](https://i.imgur.com/QrSsipl.png)
+
+找到「您也可以選用「Realtime Database」」 
+點選「建立資料庫」
+![Database](https://i.imgur.com/WGV22QR.png)
+
+選「以鎖定模式啟動」
+![DB mode](https://i.imgur.com/AiSuOgz.png)
+
+接下來我們要來訂 Database 的規則，點到「規則」分頁
+![DB Rules](https://i.imgur.com/udWwVSW.png)
+
+把原本的規則換掉，換成下列規則
+```javascript
+{
+  "rules": {
+    ".read": "auth != null",
+    ".write": "auth != null"
+  }
+}
+```
+換完後按下發佈
+![Announce Rule](https://i.imgur.com/DHPWOkN.png)
 
 這時候你已完成了 Firebase 端的設定，接下來要把設定值丟給尾牙抽獎程式…
 
@@ -45,7 +70,7 @@ OAuth 重新導向網域設定…
 ![project overview](https://i.imgur.com/o1hzyt6.png)
 
 點選"將 Firebase 加入您的網路應用程式"    
-![Firebase Web](https://i.imgur.com/Tfr0AqN.png)
+![Firebase Web](https://i.imgur.com/VEGNdvv.png)
 
 會跳出一個對話方塊，中間有要貼到抽獎程式的設定：    
 ![Firebase 設定](https://i.imgur.com/vevagxm.png)
