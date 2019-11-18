@@ -13,11 +13,17 @@ Lottery 抽獎程式
 選擇 "新增專案"    
 ![新增專案](https://i.imgur.com/mpumOPv.png)
 
-輸入專案資訊    
-![輸入專案資訊](https://i.imgur.com/qBV5kvI.png)
+輸入專案名稱    
+![輸入專案名稱](https://i.imgur.com/Ba1uQ38.png)
 
-一個 Firebase 專案就降子建立完畢了…點進該專案    
-![專案建好了](http://i.imgur.com/ZIwY0mG.png)
+按下「繼續」    
+![按繼續](https://i.imgur.com/bG20Yo7.png)
+
+設定 Google Analytics    
+![設定GA](https://i.imgur.com/xNiX4fe.png)
+
+一個 Firebase 專案就降子建立完畢了…按「繼續」    
+![專案建好了](https://i.imgur.com/S0UEkpd.png)
 
 點選 開發(DEVELOP) -> Authentication    
 ![Authentication](https://i.imgur.com/LUOgCgX.png)
@@ -25,15 +31,15 @@ Lottery 抽獎程式
 選擇 "設定登入方式"    
 在"電子郵件/密碼"項目按下編輯圖示(一支筆)   
 然後啟用→儲存，如下圖：    
-![啟用 email 認證](https://i.imgur.com/Qrj6BT0.png)
+![啟用 email 認證](https://i.imgur.com/dUGRg1s.png)
 
 往下捲到 OAuth 重新導向網域設定…   
 按下新增網域→加入 grassboy.github.io → 新增，如下圖：    
-![OAuth 設定](https://i.imgur.com/8uX7He8.png)
+![OAuth 設定](https://i.imgur.com/JsJCjx1.png)
 
 點選"使用者"分頁   
 新增使用者→指定要登入 firebase 的 email 和 密碼 → 按下"新增使用者"    
-![新增使用者](http://i.imgur.com/Zig9wyW.png)
+![新增使用者](https://i.imgur.com/ERAyJRS.png)
 
 設定備援系統資料庫
 點選 開發(DEVELOP) -> Database
@@ -48,7 +54,7 @@ Lottery 抽獎程式
 ![DB mode](https://i.imgur.com/AiSuOgz.png)
 
 接下來我們要來訂 Database 的規則，點到「規則」分頁
-![DB Rules](https://i.imgur.com/udWwVSW.png)
+![DB Rules](https://i.imgur.com/eOj6gEV.png)
 
 把原本的規則換掉，換成下列規則
 ```javascript
@@ -60,7 +66,7 @@ Lottery 抽獎程式
 }
 ```
 換完後按下發佈
-![Announce Rule](https://i.imgur.com/DHPWOkN.png)
+![Announce Rule](https://i.imgur.com/MG1c9Td.png)
 
 這時候你已完成了 Firebase 端的設定，接下來要把設定值丟給尾牙抽獎程式…
 
@@ -72,8 +78,11 @@ Lottery 抽獎程式
 點選"將 Firebase 加入您的網路應用程式"    
 ![Firebase Web](https://i.imgur.com/VEGNdvv.png)
 
-會跳出一個對話方塊，中間有要貼到抽獎程式的設定：    
-![Firebase 設定](https://i.imgur.com/vevagxm.png)
+輸入應用程式名稱：    
+![Firebase 設定](https://i.imgur.com/j6dWk65.png)
+
+送出後會顯示一段程式碼，這是要貼到抽獎程式的設定：    
+![Firebase 設定](https://i.imgur.com/40PdIFn.png)
 
 打開抽獎程式→進行系統設定    
 ![系統設定](http://i.imgur.com/7osIQo5.png)
